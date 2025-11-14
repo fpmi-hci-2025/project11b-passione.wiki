@@ -1,4 +1,4 @@
-# Event Modeling (Passione)
+# Спецификация по Event Modeling
 
 ### Event Modeling
 
